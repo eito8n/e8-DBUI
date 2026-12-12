@@ -213,7 +213,7 @@ data class AppUpdateState(
     val autoRefreshIntervalMinutes: Int = 30,
     val releaseNotes: List<AppReleaseNote> = emptyList(),
     // GitHub Releases Integration
-    val githubRepo: String = "dkym-123a456a7890/Andoroid-dashboard_forOLD",
+    val githubRepo: String = "eito8n/e8-DBUI",
     val releaseTitle: String = "",
     val releaseBody: String = "",
     val releaseHtmlUrl: String = "",

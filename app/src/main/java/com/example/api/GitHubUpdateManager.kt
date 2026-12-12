@@ -73,7 +73,7 @@ object GitHubUpdateManager {
     ): Result<GitHubReleaseInfo?> = withContext(Dispatchers.IO) {
         val cleanRepo = repo.trim().removePrefix("https://github.com/").removeSuffix("/")
         if (!cleanRepo.contains("/")) {
-            return@withContext Result.failure(IllegalArgumentException("リポジトリ形式は 'owner/repo' である必要があります (例: dkym-123a456a7890/Andoroid-dashboard_forOLD)"))
+            return@withContext Result.failure(IllegalArgumentException("リポジトリ形式は 'owner/repo' である必要があります (例: eito8n/e8-DBUI)"))
         }
 
         val requestBuilder = { path: String ->

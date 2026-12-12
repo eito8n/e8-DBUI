@@ -44,12 +44,12 @@ class ExampleUnitTest {
   @Test
   fun updateState_gitHubReleasesFields() {
     val state = AppUpdateState(
-      githubRepo = "dkym-123a456a7890/Andoroid-dashboard_forOLD",
+      githubRepo = "eito8n/e8-DBUI",
       apkFileName = "SmartDashboard-v2.6.0.apk",
       apkFileSize = 18500000L,
-      apkDownloadUrl = "https://github.com/dkym-123a456a7890/Andoroid-dashboard_forOLD/releases/download/v2.6.0/SmartDashboard-v2.6.0.apk"
+      apkDownloadUrl = "https://github.com/eito8n/e8-DBUI/releases/download/v2.6.0/SmartDashboard-v2.6.0.apk"
     )
-    assertEquals("dkym-123a456a7890/Andoroid-dashboard_forOLD", state.githubRepo)
+    assertEquals("eito8n/e8-DBUI", state.githubRepo)
     assertEquals("SmartDashboard-v2.6.0.apk", state.apkFileName)
     assertEquals(18500000L, state.apkFileSize)
     assertTrue(state.apkDownloadUrl.startsWith("https://"))

@@ -394,7 +394,7 @@ private fun StepWelcome(palette: ThemePalette) {
             verticalArrangement = Arrangement.spacedBy(6.dp)
         ) {
             Text(
-                text = "スマートダッシュボードへようこそ！",
+                text = "e8 dashboardUI へようこそ！",
                 fontSize = 20.sp,
                 fontWeight = FontWeight.Bold,
                 color = palette.textColor,
@@ -1208,7 +1208,7 @@ private fun StepAllSet(
                 textAlign = TextAlign.Center
             )
             Text(
-                text = "これでいつでも快適なスマートダッシュボードをご利用いただけます。",
+                text = "これでいつでも快適な e8 dashboardUI をご利用いただけます。",
                 fontSize = 12.sp,
                 color = palette.secondaryTextColor,
                 textAlign = TextAlign.Center

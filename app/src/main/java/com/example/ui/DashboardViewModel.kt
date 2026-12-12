@@ -523,9 +523,12 @@ class DashboardViewModel(application: Application) : AndroidViewModel(applicatio
             }
             val autoCheck = prefs.getBoolean("auto_check_updates", true)
             val autoRefreshMins = prefs.getInt("auto_refresh_interval_minutes", 30)
-            val defaultRepo = "dkym-123a456a7890/Andoroid-dashboard_forOLD"
+            val defaultRepo = "eito8n/e8-DBUI"
             var savedRepo = prefs.getString("github_repo_owner_repo", defaultRepo) ?: defaultRepo
-            if (savedRepo == "eitosabu196/SmartDashboard") {
+            if (savedRepo == "eitosabu196/SmartDashboard" ||
+                savedRepo == "dkym-123a456a7890/Andoroid-dashboard_forOLD" ||
+                savedRepo == "eito8n/Andoroid-dashboard_forOLD"
+            ) {
                 savedRepo = defaultRepo
                 prefs.edit().putString("github_repo_owner_repo", defaultRepo).apply()
             }
@@ -845,7 +848,7 @@ class DashboardViewModel(application: Application) : AndroidViewModel(applicatio
             _slideTransitionConfig.value = SlideTransitionConfig()
 
             // Re-apply default repository for updates
-            val defaultRepo = "dkym-123a456a7890/Andoroid-dashboard_forOLD"
+            val defaultRepo = "eito8n/e8-DBUI"
             prefs.edit().putString("github_repo_owner_repo", defaultRepo).apply()
             _updateState.value = AppUpdateState(
                 currentVersion = _updateState.value.currentVersion,
