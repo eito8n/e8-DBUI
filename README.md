@@ -4,6 +4,8 @@
 
 Jetpack Compose (Material Design 3) で開発されています。
 
+> **紹介ページ (GitHub Pages)**: [https://eito8n.github.io/e8-DBUI/](https://eito8n.github.io/e8-DBUI/)
+>
 > **旧リポジトリ（以前のバージョン）**: [eito8n/Andoroid-dashboard_forOLD](https://github.com/eito8n/Andoroid-dashboard_forOLD)
 >
 > **⚠️ 注意**: 主にチャレンジパッド2（Android 5.1 / 1280×800 横画面）向けに最適化されているため、他の端末では表示や動作が異なる場合があります。1280×800以上の横画面タブレットが推奨されます。
@@ -65,6 +67,15 @@ Jetpack Compose (Material Design 3) で開発されています。
 
 ### 2. アプリ内からの自動アップデート
 アプリがすでにインストールされている場合は、上部の **「更新」** アイコンまたは設定画面から最新版の確認・ダウンロード・インストールを行えます。
+
+---
+
+## 🌐 GitHub Pages 公開設定
+
+紹介ページのソースコードは `docs/` フォルダに配置されています。GitHub リポジトリの **Settings → Pages** から以下を設定すると公開されます。
+
+- **Source**: `Deploy from a branch`
+- **Branch**: `main` / `/docs`
 
 ---
 

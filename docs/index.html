@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>e8 dashboardUI — 旧型Androidタブレット向け全画面スマートディスプレイ</title>
+  <meta name="description" content="旧型Android端末やチャレンジパッド2を、時計・天気・ニュース・Xトレンド・Googleフォト連携フォトフレームが流れる全画面スマートディスプレイとして再活用するAndroidアプリ（com.e8.dbui）。" />
+  <meta property="og:title" content="e8 dashboardUI — スマートディスプレイ型Androidダッシュボード" />
+  <meta property="og:description" content="全画面フロースライドショー、左右スワイプドロワー、GoogleフォトQR連携、Android 5.1対応自動アップデートを搭載。" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge">e8</span>
+        <span class="brand-text">dashboardUI</span>
+      </a>
+      <nav class="nav-links" aria-label="メインナビゲーション">
+        <a href="#highlights">特徴</a>
+        <a href="#features">機能一覧</a>
+        <a href="#install">導入手順</a>
+        <a href="#specs">動作環境</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://github.com/eito8n/e8-DBUI/releases" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" id="nav-download-btn">
+          Releases
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            <span>Android 5.1+ (minSdk 22) ・ 横画面専用 ・ <code class="inline-code">com.e8.dbui</code></span>
+          </div>
+          <h1>
+            眠っているタブレットを、<br />
+            <span class="gradient-text">全画面スマートディスプレイ</span>へ。
+          </h1>
+          <p class="lead">
+            <strong>e8 dashboardUI</strong> は、チャレンジパッド2などの旧型Androidタブレットをリビングやデスクで常時稼働させるために設計された、全画面フロー型ダッシュボードアプリです。
+          </p>
+
+          <div class="hero-cta">
+            <a href="https://github.com/eito8n/e8-DBUI/releases" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg" id="hero-download-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span id="hero-download-label">最新APKをダウンロード</span>
+            </a>
+            <a href="https://github.com/eito8n/e8-DBUI" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.07 11.07 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              <span>GitHubリポジトリ</span>
+            </a>
+          </div>
+
+          <div class="meta-links">
+            <span id="latest-release-tag" class="release-chip">Releases: eito8n/e8-DBUI</span>
+            <a href="https://github.com/eito8n/Andoroid-dashboard_forOLD" target="_blank" rel="noopener noreferrer" class="legacy-link">
+              旧リポジトリ (eito8n/Andoroid-dashboard_forOLD) →
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Tablet Mockup -->
+        <div class="hero-preview">
+          <div class="tablet-frame" aria-label="e8 dashboardUI インタラクティブプレビュー">
+            <div class="tablet-camera"></div>
+            <div class="tablet-screen">
+              <!-- Persistent Top Status / Mini Clock -->
+              <div class="sim-status-bar">
+                <div class="sim-mini-clock" id="sim-mini-clock">12:34</div>
+                <div class="sim-status-right">
+                  <span class="sim-pill">Wi-Fi</span>
+                  <span class="sim-pill sim-pill-ok">100%</span>
+                </div>
+              </div>
+
+              <!-- Vertical Flowing Slides Container -->
+              <div class="sim-slides-viewport">
+                <div class="sim-slides-track" id="sim-slides-track">
+                  <!-- Slide 0: Clock -->
+                  <div class="sim-slide sim-slide-clock">
+                    <div class="sim-slide-badge">CLOCK</div>
+                    <div class="sim-big-time" id="sim-big-time">12:34<span class="sim-sec">56</span></div>
+                    <div class="sim-date" id="sim-date">2026年12月12日（土）・ 令和8年</div>
+                  </div>
+                  <!-- Slide 1: News -->
+                  <div class="sim-slide sim-slide-news">
+                    <div class="sim-slide-badge">NEWS</div>
+                    <div class="sim-card-title">最新ニュース速報</div>
+                    <ul class="sim-news-list">
+                      <li><span>速報</span> 国内主要ニュースをリアルタイムで自動巡回表示</li>
+                      <li><span>天気</span> 週末の気温変化と最新の気象トピック</li>
+                      <li><span>テック</span> QRコード読み取りでスマホ連携がより快適に</li>
+                    </ul>
+                  </div>
+                  <!-- Slide 2: X Trends -->
+                  <div class="sim-slide sim-slide-trends">
+                    <div class="sim-slide-badge">X TRENDS</div>
+                    <div class="sim-card-title">日本のトレンド</div>
+                    <div class="sim-trend-tags">
+                      <span>#スマートディスプレイ</span>
+                      <span>#チャレンジパッド2</span>
+                      <span>#フォトフレーム</span>
+                      <span>#今日の天気</span>
+                      <span>#記念日</span>
+                    </div>
+                  </div>
+                  <!-- Slide 3: Weather -->
+                  <div class="sim-slide sim-slide-weather">
+                    <div class="sim-slide-badge">WEATHER</div>
+                    <div class="sim-weather-row">
+                      <div class="sim-weather-icon">☀️</div>
+                      <div>
+                        <div class="sim-weather-temp">18.4°C</div>
+                        <div class="sim-weather-desc">晴れ ・ 降水確率 10% ・ 風速 2.4m/s</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Left Drawer Overlay (App Launcher) -->
+              <div class="sim-drawer sim-drawer-left" id="sim-drawer-left">
+                <div class="sim-drawer-title">🚀 アプリランチャー</div>
+                <div class="sim-app-grid">
+                  <div class="sim-app-chip">Chrome</div>
+                  <div class="sim-app-chip">YouTube</div>
+                  <div class="sim-app-chip">設定</div>
+                  <div class="sim-app-chip">ファイル</div>
+                </div>
+              </div>
+
+              <!-- Right Drawer Overlay (Utilities) -->
+              <div class="sim-drawer sim-drawer-right" id="sim-drawer-right">
+                <div class="sim-drawer-title">🛠️ 便利機能</div>
+                <div class="sim-tool-list">
+                  <div>⏱️ タイマー・アラーム</div>
+                  <div>🧮 スマート電卓</div>
+                  <div>🤖 AIアシスタント</div>
+                  <div>🖼️ Googleフォト + QR読取</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Mockup Controls -->
+          <div class="sim-controls" role="group" aria-label="プレビュー操作">
+            <button type="button" class="sim-btn" id="btn-drawer-left">← 左スワイプ: アプリ</button>
+            <div class="sim-slide-dots">
+              <button type="button" class="sim-dot active" data-slide="0" aria-label="時計スライド">時計</button>
+              <button type="button" class="sim-dot" data-slide="1" aria-label="ニューススライド">ニュース</button>
+              <button type="button" class="sim-dot" data-slide="2" aria-label="トレンドスライド">トレンド</button>
+              <button type="button" class="sim-dot" data-slide="3" aria-label="天気スライド">天気</button>
+            </div>
+            <button type="button" class="sim-btn" id="btn-drawer-right">右スワイプ: 機能 →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section id="highlights" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">WHY e8 dashboardUI</span>
+          <h2>UIを一新した4つのポイント</h2>
+          <p>情報が見やすく、操作が直感的。旧型タブレットでも軽快に動くように細部まで設計されています。</p>
+        </div>
+
+        <div class="highlights-grid">
+          <article class="card highlight-card">
+            <div class="card-icon icon-sky">🎬</div>
+            <h3>全画面フロースライドショー</h3>
+            <p>
+              時計・ニュース・Xトレンド・天気が1画面ずつ全画面で上から下へ順番に流れます。表示したい内容や順番、アニメーション／イージングは設定や初期セットアップから自由に選べます。
+            </p>
+          </article>
+
+          <article class="card highlight-card">
+            <div class="card-icon icon-indigo">👆</div>
+            <h3>左右スワイプの2面ドロワー</h3>
+            <p>
+              普段はスッキリした情報ディスプレイとして表示しつつ、左端から引けばアプリランチャー、右端から引けばタイマー・電卓・AI・フォトフレームがすぐ呼び出せます。
+            </p>
+          </article>
+
+          <article class="card highlight-card">
+            <div class="card-icon icon-emerald">📷</div>
+            <h3>Googleフォト連携 & QR読取</h3>
+            <p>
+              共有アルバムのリンクを貼るだけでなく、スマホに出したQRコードをタブレットのカメラで読み取るだけで即連携。背面カメラがない機種では前面カメラに自動切替します。
+            </p>
+          </article>
+
+          <article class="card highlight-card">
+            <div class="card-icon icon-amber">🔄</div>
+            <h3>Android 5.1対応 自動アップデート</h3>
+            <p>
+              古いAndroid端末（Android 5〜7系）で発生しがちなSSL/TLS証明書エラーを回避する通信対策を内蔵。アプリ内からGitHub Releasesの最新APKを直接取得・更新できます。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid Section -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">FEATURES</span>
+          <h2>搭載機能一覧</h2>
+          <p>情報表示パネルから日常の便利ツールまで、1つのアプリに統合しています。</p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="card bento-item">
+            <div class="bento-tag">常時表示</div>
+            <h3>🕒 時計・日付 & 和暦</h3>
+            <p>大きなデジタル時計、秒数、和暦（令和）、Wi-Fi・バッテリー状態を表示。他のスライド中も時計を常に確認できます。</p>
+          </div>
+          <div class="card bento-item">
+            <div class="bento-tag">Open-Meteo API</div>
+            <h3>☀️ 天気予報 & 週間予報</h3>
+            <p>現在の天気・気温・体感温度・降水量・風速・週間予報を表示。初期設定や設定画面から地域を変更できます。</p>
+          </div>
+          <div class="card bento-item">
+            <div class="bento-tag">自動巡回</div>
+            <h3>📰 ニュース速報</h3>
+            <p>最新の主要ニュース・地域ニュースを取得して表示。見やすい全画面レイアウトで情報をサッと把握できます。</p>
+          </div>
+          <div class="card bento-item">
+            <div class="bento-tag">QR検索連携</div>
+            <h3>🔥 X (Twitter) トレンド</h3>
+            <p>日本で話題のキーワードをリアルタイム表示。気になるワードはタップひとつでスマホ用検索QRコードを生成できます。</p>
+          </div>
+          <div class="card bento-item">
+            <div class="bento-tag">Wikipedia連携</div>
+            <h3>🎉 今日は何の日 & 誕生日</h3>
+            <p>その日の記念日や歴史トピックに加えて、同じ日に生まれた有名人も日本語Wikipedia API経由で取得して表示します。</p>
+          </div>
+          <div class="card bento-item">
+            <div class="bento-tag">日常管理</div>
+            <h3>📅 カレンダー & ToDo</h3>
+            <p>月間カレンダーとチェックリスト形式のタスク管理を内蔵。予定の確認から日々のやるべきことまで管理できます。</p>
+          </div>
+          <div class="card bento-item bento-wide">
+            <div class="bento-tag">右スワイプ便利機能</div>
+            <h3>🛠️ タイマー / 電卓 / AIノート / フォトフレーム</h3>
+            <p>
+              長押し連続増減できる複数タイマー＆アラーム、10%税込・税抜ショートカット付きスマート電卓、Gemini AIアシスタント、そしてサンプル画像を廃し自分の写真やGoogleフォト共有アルバムだけを流せるフォトフレームを収録しています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Installation Guide -->
+    <section id="install" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">GETTING STARTED</span>
+          <h2>導入・アップデート方法</h2>
+          <p>GitHub Releases から APK をインストールするだけで利用開始できます。</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="card step-card">
+            <span class="step-num">01</span>
+            <h3>APKをダウンロード</h3>
+            <p>
+              <a href="https://github.com/eito8n/e8-DBUI/releases" target="_blank" rel="noopener noreferrer">eito8n/e8-DBUI Releases</a>
+              の最新リリースから APK ファイルをダウンロードします。
+            </p>
+          </div>
+          <div class="card step-card">
+            <span class="step-num">02</span>
+            <h3>端末にインストール</h3>
+            <p>
+              ダウンロードした APK を開いてインストールし、5ステップの初期セットアップウィザードで地域・テーマ・流す画面を設定します。
+            </p>
+          </div>
+          <div class="card step-card">
+            <span class="step-num">03</span>
+            <h3>アプリ内から自動更新</h3>
+            <p>
+              導入後はアプリ内の「更新」メニューからワンタップで最新版を確認・ダウンロード・更新できます。ブラウザからの直接ダウンロードにも対応しています。
+            </p>
+          </div>
+        </div>
+
+        <div class="notice-box" role="note">
+          <strong>💡 旧バージョン（com.example）からの移行について</strong>
+          <p>
+            アプリケーションIDが <code class="inline-code">com.e8.dbui</code> へ変更されたため、旧リポジトリ版（<a href="https://github.com/eito8n/Andoroid-dashboard_forOLD" target="_blank" rel="noopener noreferrer">eito8n/Andoroid-dashboard_forOLD</a>）とは別アプリとして新規インストールされます。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Device & Specs -->
+    <section id="specs" class="section section-alt">
+      <div class="container">
+        <div class="specs-card">
+          <div class="specs-col">
+            <span class="section-kicker">SPECIFICATIONS</span>
+            <h2>動作環境・技術仕様</h2>
+            <p class="specs-note">
+              ⚠️ 主に<strong>チャレンジパッド2</strong>向けに調整されているため、他の端末では一部レイアウトや動作が異なる場合があります。1280×800以上の横画面タブレットでの利用を推奨します。
+            </p>
+          </div>
+          <dl class="specs-list">
+            <div>
+              <dt>アプリ名</dt>
+              <dd>e8 dashboardUI</dd>
+            </div>
+            <div>
+              <dt>パッケージID</dt>
+              <dd><code>com.e8.dbui</code></dd>
+            </div>
+            <div>
+              <dt>対応Android</dt>
+              <dd>Android 5.1 以上 (minSdk 22 / targetSdk 36)</dd>
+            </div>
+            <div>
+              <dt>画面向き</dt>
+              <dd>横画面専用 (Landscape)</dd>
+            </div>
+            <div>
+              <dt>開発技術</dt>
+              <dd>Kotlin / Jetpack Compose (Material 3) / CameraX / ZXing</dd>
+            </div>
+            <div>
+              <dt>更新リポジトリ</dt>
+              <dd><a href="https://github.com/eito8n/e8-DBUI" target="_blank" rel="noopener noreferrer">eito8n/e8-DBUI</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">e8 dashboardUI <span class="footer-id">(com.e8.dbui)</span></div>
+        <p class="footer-sub">旧型Androidタブレットをスマートディスプレイ化するオープンプロジェクト</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/eito8n/e8-DBUI" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/eito8n/e8-DBUI/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/eito8n/e8-DBUI/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+        <a href="https://github.com/eito8n/Andoroid-dashboard_forOLD" target="_blank" rel="noopener noreferrer">旧リポジトリ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
